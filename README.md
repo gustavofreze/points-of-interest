@@ -56,8 +56,8 @@ carries its own `baseUrl`, so no environment import is needed to point it at `ht
 The domain events view shows the commands that raise each event and the aggregate that owns it. No consumer reacts
 to them yet.
 
-Sources: [points-of-interest-flow.html](docs/diagrams/points-of-interest-flow.html),
-[points-of-interest-events.html](docs/diagrams/points-of-interest-events.html).
+Sources: [points-of-interest-flow.toml](docs/diagrams/points-of-interest-flow.toml),
+[points-of-interest-events.toml](docs/diagrams/points-of-interest-events.toml).
 
 ### Use cases
 
