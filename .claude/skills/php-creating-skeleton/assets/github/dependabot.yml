@@ -4,7 +4,7 @@ updates:
   - package-ecosystem: "composer"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     # The dependency-policy cooldown in CLAUDE.md. Only a vendor the team maintains is exempt,
     # never one the team merely consumes.
     cooldown:
@@ -29,7 +29,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     cooldown:
       default-days: 7
     commit-message:
