@@ -1,0 +1,46 @@
+# points-of-interest communication: an HTTP client registers and searches points; every registration writes the point
+# with its outbox_events row in one MySQL transaction. No dependency, no relay.
+# Build: python3 ~/.claude/skills/arch-diagrams/scripts/build.py docs/diagrams/points-of-interest-flow.toml
+
+[diagram]
+name = "points-of-interest-flow"
+layout = "flow"
+theme = "default"
+title = "Points Of Interest service communication"
+eyebrow = "points-of-interest · communication"
+description = """One write request through the points-of-interest service: an HTTP client registers a point, the \
+service writes it with its outbox_events row in one MySQL transaction and answers. It calls no dependency, and \
+nothing relays the outbox yet."""
+
+[focal]
+name = "points-of-interest"
+kind = "service"
+subtitle = "GPS points and proximity search"
+groups = [
+  ["Points", "Register, list"],
+  ["Proximity", "Within a distance"],
+  ["Seed", "Seven points"],
+  ["Outbox", "Point events"],
+]
+
+[[callers]]
+name = "API client"
+kind = "app"
+note = ["Postman collection,", "any HTTP client"]
+ask = "Points of interest"
+
+[[dependencies]]
+name = "No dependency call"
+note = "Standalone service"
+placeholder = true
+
+[store]
+name = "MySQL"
+tech = "mysql"
+note = ["points_of_interest,", "outbox_events"]
+kind = "database"
+write = "Writes point + outbox"
+commit = "Commit"
+
+[legend]
+card = "Caller"

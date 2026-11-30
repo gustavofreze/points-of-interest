@@ -1,0 +1,22 @@
+# points-of-interest domain events (EventStorming): the command that raises the one event of the PointOfInterest
+# aggregate. The event is stored in outbox_events and no consumer subscribes to it, so the view has no reacting context.
+# Build: python3 ~/.claude/skills/arch-diagrams/scripts/build.py docs/diagrams/points-of-interest-events.toml
+
+[diagram]
+name = "points-of-interest-events"
+layout = "events"
+theme = "default"
+title = "Points Of Interest domain events"
+eyebrow = "points-of-interest · domain events"
+description = """EventStorming view: the points-of-interest command that raises its domain event and the \
+PointOfInterest aggregate that owns it. No consumer reacts to it yet."""
+
+[events]
+own = "points-of-interest"
+columns = ["actor", "command", "aggregate", "event"]
+
+[[flows]]
+actor = "API client"
+command = ["Register point of interest", "RegisterPointOfInterest"]
+aggregate = "Point of interest"
+event = ["Point of interest registered", "PointOfInterestRegistered"]
