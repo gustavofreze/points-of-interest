@@ -27,7 +27,8 @@ groups = [
 name = "API client"
 kind = "app"
 note = ["Postman collection,", "any HTTP client"]
-ask = "Points of interest"
+ask = "Stores and finds points"
+response = "Point id, matches"
 
 [[dependencies]]
 name = "No dependency call"
@@ -40,7 +41,7 @@ tech = "mysql"
 note = ["points_of_interest,", "outbox_events"]
 kind = "database"
 write = "Writes point + outbox"
-commit = "Commit"
+commit = "Commit confirmed"
 
 [legend]
 card = "Caller"
