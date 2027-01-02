@@ -76,7 +76,7 @@
         ],
         "test-file": "php ./vendor/bin/phpunit --configuration phpunit.xml --no-coverage --filter",
         "tests": [
-            "RUN_MIGRATIONS=1 php -d memory_limit=2G ./vendor/bin/phpunit --configuration phpunit.xml --no-progress tests",
+            "RUN_MIGRATIONS=1 XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/phpunit --configuration phpunit.xml --no-progress tests",
             "php ./vendor/bin/infection --threads=1 --no-progress --show-mutations=0 --logger-html=reports/coverage/mutation-report.html"
         ]
     }

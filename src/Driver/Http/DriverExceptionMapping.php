@@ -21,25 +21,25 @@ final readonly class DriverExceptionMapping implements ExceptionMapping
             ->when(exceptionClass: PointOfInterestAlreadyExists::class)
             ->mapsTo(
                 code: 'POINT_OF_INTEREST_ALREADY_EXISTS',
-                status: Code::CONFLICT->value,
+                status: Code::CONFLICT,
                 message: 'A point of interest with this name already exists at these coordinates.'
             )
             ->when(exceptionClass: CoordinateOutOfRange::class)
             ->resolvesWith(resolver: static fn(CoordinateOutOfRange $error): MappedError => new MappedError(
                 code: 'COORDINATE_OUT_OF_RANGE',
-                status: Code::UNPROCESSABLE_ENTITY->value,
+                status: Code::UNPROCESSABLE_ENTITY,
                 message: $error->getMessage()
             ))
             ->whenAny(exceptionClasses: [EmptyName::class, NameTooLong::class])
             ->resolvesWith(resolver: static fn(EmptyName|NameTooLong $error): MappedError => new MappedError(
                 code: 'INVALID_NAME',
-                status: Code::UNPROCESSABLE_ENTITY->value,
+                status: Code::UNPROCESSABLE_ENTITY,
                 message: $error->getMessage()
             ))
             ->when(exceptionClass: InvalidRequest::class)
             ->resolvesWith(resolver: static fn(InvalidRequest $error): MappedError => new MappedError(
                 code: 'INVALID_REQUEST',
-                status: Code::UNPROCESSABLE_ENTITY->value,
+                status: Code::UNPROCESSABLE_ENTITY,
                 message: implode(', ', $error->messages)
             ));
     }

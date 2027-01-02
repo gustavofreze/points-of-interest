@@ -73,9 +73,10 @@ The persisted payload is a contract, not a dump of the domain event. A translato
 integration event carrying primitives and payload types the service owns, and a payload serializer turns that into the
 row. Serializing the domain event directly is prohibited: its value objects expose whatever internal state their
 libraries happen to hold, which reaches the row as arbitrary structure and changes shape on a library upgrade nobody
-reviewed. Where a package supplies the write side, these are the classes the service actually writes, and they live in
-the `Driven/<Aggregate>/Outbox/` directory the § Adapter kinds row names, with the integration event types under an
-`Event/` subdirectory beside them.
+reviewed. Where a package supplies the write side, it supplies the payload serializer too, configured with the naming
+the contract uses, and a hand-written one exists only when an event needs a shape that serializer cannot give. What the
+service writes is the translator, in the `Driven/<Aggregate>/Outbox/` directory the § Adapter kinds row names, with the
+integration event types under an `Event/` subdirectory beside it.
 
 Reading the payload back proves the shape: assert the persisted JSON of at least one fact per aggregate in an
 integration test. Asserting only `event_type` leaves the translator untested, because a service with the translator

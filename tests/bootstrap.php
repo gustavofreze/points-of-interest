@@ -9,6 +9,7 @@ use TinyBlocks\DockerContainer\MySQLDockerContainer;
 require_once __DIR__ . '/../vendor/autoload.php';
 
 BypassFinals::enable();
+BypassFinals::denyPaths(masks: ['*/vendor/respect/*']);
 
 $network = (string)(getenv('TEST_NETWORK') ?: 'points-of-interest-test_default');
 $template = 'points-of-interest-adm-test-%s';
@@ -23,6 +24,7 @@ FlywayDockerContainer::from(image: 'flyway/flyway:13.12')
             ->withNetwork(name: $network)
             ->withDatabase(database: 'points_of_interest_adm_test')
             ->withRootPassword(rootPassword: 'root')
+            ->withoutTimezoneNames()
             ->withEphemeralStorage()
     )
     ->withNetwork(name: $network)

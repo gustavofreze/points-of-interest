@@ -61,7 +61,7 @@ A non-2xx response is a well-formed response, so the `Transport` returns it rath
 success from failure with a single `Response::isSuccess()` guard. The not-success branch passes `Response::code()` to a
 `<Gateway>Error` enum and throws the result, never an inline per-status if-ladder. A transport-level failure (DNS,
 connection refused, timeout) has no status, so the catch passes `null` and the enum resolves it to the timeout case.
-`TinyBlocks\Http\Exceptions\HttpException` is caught and re-thrown the same way. The literal `<Gateway>Error` enum
+`TinyBlocks\Http\Exceptions\HttpFailure` is caught and re-thrown the same way. The literal `<Gateway>Error` enum
 shape, with its `from(?Code)`and `toException()` operations, is in the php-creating-driven skill.
 
 ## Gateway failure exception layering
@@ -69,7 +69,7 @@ shape, with its `from(?Code)`and `toException()` operations, is in the php-creat
 A gateway or port failure is NOT a domain exception. Port outcomes (the gateway being unavailable, timing out, or
 rejecting credentials) and business rejections (the provider declined a well-formed 4xx request) are application-layer
 port failures in `src/Application/Exceptions/`, mapped to HTTP status by `Driver/Http/ExceptionMapping` at the inbound
-boundary. Purely technical infrastructure failures (a raw transport `HttpException` before translation, broker errors,
+boundary. Purely technical infrastructure failures (a raw transport `HttpFailure` before translation, broker errors,
 file system errors) stay out of both the domain and the application layers and extend `RuntimeException`. This split is
 delegated here by `php-hex-driver-http` (§ Exception to HTTP mapping). The `<Operation><Failure>` naming and the
 canonical gateway exception list are in the php-creating-driven skill.

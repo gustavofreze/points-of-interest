@@ -114,7 +114,7 @@ A conditional library is added only when the service's code requires it:
 |:---------------------|:----------------------------------|:------------------------------------------------------------|
 | Value objects        | `tiny-blocks/value-object`        | The domain defines value objects.                           |
 | Database abstraction | `doctrine/dbal`                   | The service persists state (a repository adapter exists).   |
-| UUIDs                | `ramsey/uuid`                     | The domain generates UUID identifiers.                      |
+| UUIDs                | `tiny-blocks/uuid`                | The domain generates UUID identifiers.                      |
 | Time abstractions    | `tiny-blocks/time`                | The domain models time.                                     |
 | Collections          | `tiny-blocks/collection`          | The domain uses typed collections.                          |
 | Country codes        | `tiny-blocks/country`             | The domain models ISO-3166 country codes.                   |
