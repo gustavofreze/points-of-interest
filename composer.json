@@ -19,21 +19,21 @@
         "ext-pdo": "*",
         "doctrine/dbal": "^4.5",
         "php-di/slim-bridge": "^3.4",
-        "ramsey/uuid": "^4.9",
         "respect/validation": "^3.1",
         "slim/psr7": "^1.8",
         "slim/slim": "^4.15",
-        "tiny-blocks/building-blocks": "^7.0",
-        "tiny-blocks/environment-variable": "^3.0",
-        "tiny-blocks/http": "^8.0",
-        "tiny-blocks/http-error-handler": "^3.0",
-        "tiny-blocks/http-health-check": "^1.2",
-        "tiny-blocks/http-logging": "^1.6",
-        "tiny-blocks/http-query": "^3.0",
-        "tiny-blocks/logger": "^4.0",
-        "tiny-blocks/mapper": "^3.2",
-        "tiny-blocks/outbox": "^7.0",
-        "tiny-blocks/value-object": "^5.0"
+        "tiny-blocks/building-blocks": "^8.1",
+        "tiny-blocks/environment-variable": "^3.1",
+        "tiny-blocks/http": "^10.0",
+        "tiny-blocks/http-error-handler": "^4.2",
+        "tiny-blocks/http-health-check": "^1.8",
+        "tiny-blocks/http-logging": "^1.11",
+        "tiny-blocks/http-query": "^4.1",
+        "tiny-blocks/logger": "^4.3",
+        "tiny-blocks/mapper": "^3.7",
+        "tiny-blocks/outbox": "^9.2",
+        "tiny-blocks/uuid": "^1.1",
+        "tiny-blocks/value-object": "^5.1"
     },
     "require-dev": {
         "dg/bypass-finals": "^1.11",
@@ -43,7 +43,7 @@
         "phpunit/phpunit": "^13.4",
         "slevomat/coding-standard": "^8.31",
         "squizlabs/php_codesniffer": "^4.0",
-        "tiny-blocks/docker-container": "^6.1"
+        "tiny-blocks/docker-container": "^7.1"
     },
     "minimum-stability": "stable",
     "prefer-stable": true,
@@ -82,7 +82,7 @@
         ],
         "test-file": "RUN_MIGRATIONS=1 php ./vendor/bin/phpunit --configuration phpunit.xml --no-coverage --filter",
         "tests": [
-            "RUN_MIGRATIONS=1 php -d memory_limit=2G ./vendor/bin/phpunit --configuration phpunit.xml tests",
+            "RUN_MIGRATIONS=1 XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/phpunit --configuration phpunit.xml tests",
             "php ./vendor/bin/infection --threads=max --logger-html=reports/coverage/mutation-report.html --coverage=reports/coverage"
         ]
     }

@@ -49,7 +49,7 @@ final readonly class <Provider>Client
     {
         try {
             $response = $this->http->send(request: $request);
-        } catch (HttpException) {
+        } catch (HttpFailure) {
             throw <Gateway>Error::from(code: null)->toException();
         }
 

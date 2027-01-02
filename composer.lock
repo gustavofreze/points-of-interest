@@ -4,80 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "443b296e0db4947016d575127c362d53",
+    "content-hash": "02e687935255bb3e123fc82adb3e2428",
     "packages": [
         {
-            "name": "brick/math",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/brick/math.git",
-                "reference": "2effe05d2177c451b86c6a073196a4034c02f211"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/brick/math/zipball/2effe05d2177c451b86c6a073196a4034c02f211",
-                "reference": "2effe05d2177c451b86c6a073196a4034c02f211",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.2"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "2.2.13",
-                "phpstan/phpstan-phpunit": "2.0.18",
-                "phpunit/phpunit": "^11.5"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Brick\\Math\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "description": "Arbitrary-precision arithmetic library",
-            "keywords": [
-                "Arbitrary-precision",
-                "BigInteger",
-                "BigRational",
-                "arithmetic",
-                "bigdecimal",
-                "bignum",
-                "bignumber",
-                "brick",
-                "decimal",
-                "integer",
-                "math",
-                "mathematics",
-                "rational"
-            ],
-            "support": {
-                "issues": "https://github.com/brick/math/issues",
-                "source": "https://github.com/brick/math/tree/1.0.0"
-            },
-            "funding": [
-                {
-                    "url": "https://github.com/BenMorel",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-09-12T10:28:18+00:00"
-        },
-        {
             "name": "doctrine/dbal",
-            "version": "4.5.0",
+            "version": "4.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/dbal.git",
-                "reference": "c435cd7ea33e17d2a89288caf994cf3d4549b879"
+                "reference": "1b56fbfb22704712786fea81ff4bb156fcc6427e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/dbal/zipball/c435cd7ea33e17d2a89288caf994cf3d4549b879",
-                "reference": "c435cd7ea33e17d2a89288caf994cf3d4549b879",
+                "url": "https://api.github.com/repos/doctrine/dbal/zipball/1b56fbfb22704712786fea81ff4bb156fcc6427e",
+                "reference": "1b56fbfb22704712786fea81ff4bb156fcc6427e",
                 "shasum": ""
             },
             "require": {
@@ -90,14 +30,15 @@
                 "doctrine/coding-standard": "14.0.0",
                 "fig/log-test": "^1",
                 "jetbrains/phpstorm-stubs": "2023.2",
-                "phpstan/phpstan": "2.1.30",
+                "phpstan/phpstan": "2.3.4",
                 "phpstan/phpstan-phpunit": "2.0.7",
                 "phpstan/phpstan-strict-rules": "^2",
                 "phpunit/phpunit": "11.5.56",
                 "slevomat/coding-standard": "8.31.1",
                 "squizlabs/php_codesniffer": "4.0.4",
                 "symfony/cache": "^6.3.8|^7.0|^8.0",
-                "symfony/console": "^5.4|^6.3|^7.0|^8.0"
+                "symfony/console": "^5.4|^6.3|^7.0|^8.0",
+                "symfony/service-contracts": "^2.2 || ^3.0"
             },
             "suggest": {
                 "symfony/console": "For helpful console commands such as SQL execution and import of files."
@@ -154,7 +95,7 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/dbal/issues",
-                "source": "https://github.com/doctrine/dbal/tree/4.5.0"
+                "source": "https://github.com/doctrine/dbal/tree/4.6.0"
             },
             "funding": [
                 {
@@ -170,24 +111,25 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-24T16:11:26+00:00"
+            "time": "2026-11-14T18:08:09+00:00",
+            "published-time": "2026-11-14T18:18:19+00:00"
         },
         {
             "name": "doctrine/deprecations",
-            "version": "1.1.6",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/deprecations.git",
-                "reference": "d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca"
+                "reference": "d2e16653a734c8784c1851ad68b02f997b53ca82"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/deprecations/zipball/d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca",
-                "reference": "d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca",
+                "url": "https://api.github.com/repos/doctrine/deprecations/zipball/d2e16653a734c8784c1851ad68b02f997b53ca82",
+                "reference": "d2e16653a734c8784c1851ad68b02f997b53ca82",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.1 || ^8.0"
+                "php": "^7.4 || ^8.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<=7.5 || >=14"
@@ -216,9 +158,10 @@
             "homepage": "https://www.doctrine-project.org/",
             "support": {
                 "issues": "https://github.com/doctrine/deprecations/issues",
-                "source": "https://github.com/doctrine/deprecations/tree/1.1.6"
+                "source": "https://github.com/doctrine/deprecations/tree/1.2.0"
             },
-            "time": "2026-02-07T07:09:04+00:00"
+            "time": "2026-11-11T10:04:49+00:00",
+            "published-time": "2026-11-11T10:12:24+00:00"
         },
         {
             "name": "fig/http-message-util",
@@ -604,7 +547,8 @@
             "support": {
                 "source": "https://github.com/php-fig/cache/tree/3.0.0"
             },
-            "time": "2021-02-03T23:26:27+00:00"
+            "time": "2021-02-03T23:26:27+00:00",
+            "published-time": "2021-02-03T23:27:34+00:00"
         },
         {
             "name": "psr/container",
@@ -709,7 +653,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-client"
             },
-            "time": "2023-09-23T14:17:50+00:00"
+            "time": "2023-09-23T14:17:50+00:00",
+            "published-time": "2023-09-23T14:18:12+00:00"
         },
         {
             "name": "psr/http-factory",
@@ -764,7 +709,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2024-04-15T12:06:14+00:00"
+            "time": "2024-04-15T12:06:14+00:00",
+            "published-time": "2024-05-10T07:32:19+00:00"
         },
         {
             "name": "psr/http-message",
@@ -817,7 +763,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-message/tree/2.0"
             },
-            "time": "2023-04-04T09:54:51+00:00"
+            "time": "2023-04-04T09:54:51+00:00",
+            "published-time": "2023-04-04T09:55:35+00:00"
         },
         {
             "name": "psr/http-server-handler",
@@ -873,7 +820,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-server-handler/tree/1.0.2"
             },
-            "time": "2023-04-10T20:06:20+00:00"
+            "time": "2023-04-10T20:06:20+00:00",
+            "published-time": "2023-04-10T20:07:30+00:00"
         },
         {
             "name": "psr/http-server-middleware",
@@ -930,7 +878,8 @@
                 "issues": "https://github.com/php-fig/http-server-middleware/issues",
                 "source": "https://github.com/php-fig/http-server-middleware/tree/1.0.2"
             },
-            "time": "2023-04-11T06:14:47+00:00"
+            "time": "2023-04-11T06:14:47+00:00",
+            "published-time": "2023-04-11T06:15:22+00:00"
         },
         {
             "name": "psr/log",
@@ -980,7 +929,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
@@ -1025,160 +975,6 @@
                 "source": "https://github.com/ralouphie/getallheaders/tree/develop"
             },
             "time": "2019-03-08T08:55:37+00:00"
-        },
-        {
-            "name": "ramsey/collection",
-            "version": "2.1.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/ramsey/collection.git",
-                "reference": "344572933ad0181accbf4ba763e85a0306a8c5e2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/ramsey/collection/zipball/344572933ad0181accbf4ba763e85a0306a8c5e2",
-                "reference": "344572933ad0181accbf4ba763e85a0306a8c5e2",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "captainhook/plugin-composer": "^5.3",
-                "ergebnis/composer-normalize": "^2.45",
-                "fakerphp/faker": "^1.24",
-                "hamcrest/hamcrest-php": "^2.0",
-                "jangregor/phpstan-prophecy": "^2.1",
-                "mockery/mockery": "^1.6",
-                "php-parallel-lint/php-console-highlighter": "^1.0",
-                "php-parallel-lint/php-parallel-lint": "^1.4",
-                "phpspec/prophecy-phpunit": "^2.3",
-                "phpstan/extension-installer": "^1.4",
-                "phpstan/phpstan": "^2.1",
-                "phpstan/phpstan-mockery": "^2.0",
-                "phpstan/phpstan-phpunit": "^2.0",
-                "phpunit/phpunit": "^10.5",
-                "ramsey/coding-standard": "^2.3",
-                "ramsey/conventional-commits": "^1.6",
-                "roave/security-advisories": "dev-latest"
-            },
-            "type": "library",
-            "extra": {
-                "captainhook": {
-                    "force-install": true
-                },
-                "ramsey/conventional-commits": {
-                    "configFile": "conventional-commits.json"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Ramsey\\Collection\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Ben Ramsey",
-                    "email": "ben@benramsey.com",
-                    "homepage": "https://benramsey.com"
-                }
-            ],
-            "description": "A PHP library for representing and manipulating collections.",
-            "keywords": [
-                "array",
-                "collection",
-                "hash",
-                "map",
-                "queue",
-                "set"
-            ],
-            "support": {
-                "issues": "https://github.com/ramsey/collection/issues",
-                "source": "https://github.com/ramsey/collection/tree/2.1.1"
-            },
-            "time": "2025-03-22T05:38:12+00:00"
-        },
-        {
-            "name": "ramsey/uuid",
-            "version": "4.9.4",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/ramsey/uuid.git",
-                "reference": "75d73f48d02797c2c285a7e9f348fadc0102ffe2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/ramsey/uuid/zipball/75d73f48d02797c2c285a7e9f348fadc0102ffe2",
-                "reference": "75d73f48d02797c2c285a7e9f348fadc0102ffe2",
-                "shasum": ""
-            },
-            "require": {
-                "brick/math": "^0.8.16 || ^0.9 || ^0.10 || ^0.11 || ^0.12 || ^0.13 || ^0.14 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^0.19 || ^0.20 || ^1.0",
-                "php": "^8.0",
-                "ramsey/collection": "^1.2 || ^2.0"
-            },
-            "replace": {
-                "rhumsaa/uuid": "self.version"
-            },
-            "require-dev": {
-                "captainhook/captainhook": "^5.25",
-                "captainhook/plugin-composer": "^5.3",
-                "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "ergebnis/composer-normalize": "^2.47",
-                "mockery/mockery": "^1.6",
-                "paragonie/random-lib": "^2",
-                "php-mock/php-mock": "^2.6",
-                "php-mock/php-mock-mockery": "^1.5",
-                "php-parallel-lint/php-parallel-lint": "^1.4.0",
-                "phpbench/phpbench": "^1.2.14",
-                "phpstan/extension-installer": "^1.4",
-                "phpstan/phpstan": "^2.1",
-                "phpstan/phpstan-mockery": "^2.0",
-                "phpstan/phpstan-phpunit": "^2.0",
-                "phpunit/phpunit": "^9.6",
-                "slevomat/coding-standard": "^8.18",
-                "squizlabs/php_codesniffer": "^3.13"
-            },
-            "suggest": {
-                "ext-bcmath": "Enables faster math with arbitrary-precision integers using BCMath.",
-                "ext-gmp": "Enables faster math with arbitrary-precision integers using GMP.",
-                "ext-uuid": "Enables the use of PeclUuidTimeGenerator and PeclUuidRandomGenerator.",
-                "paragonie/random-lib": "Provides RandomLib for use with the RandomLibAdapter",
-                "ramsey/uuid-doctrine": "Allows the use of Ramsey\\Uuid\\Uuid as Doctrine field type."
-            },
-            "type": "library",
-            "extra": {
-                "captainhook": {
-                    "force-install": true
-                }
-            },
-            "autoload": {
-                "files": [
-                    "src/functions.php"
-                ],
-                "psr-4": {
-                    "Ramsey\\Uuid\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "description": "A PHP library for generating and working with universally unique identifiers (UUIDs).",
-            "keywords": [
-                "guid",
-                "identifier",
-                "uuid"
-            ],
-            "support": {
-                "issues": "https://github.com/ramsey/uuid/issues",
-                "source": "https://github.com/ramsey/uuid/tree/4.9.4"
-            },
-            "time": "2026-09-16T11:39:30+00:00"
         },
         {
             "name": "respect/string-formatter",
@@ -1919,34 +1715,33 @@
         },
         {
             "name": "tiny-blocks/building-blocks",
-            "version": "7.0.0",
+            "version": "8.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/building-blocks.git",
-                "reference": "79095cd315a34cbed532a66c4f7041636d90a71c"
+                "reference": "d10fe4417b42ece6fac7ff4e0920d2d889afcf53"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/building-blocks/zipball/79095cd315a34cbed532a66c4f7041636d90a71c",
-                "reference": "79095cd315a34cbed532a66c4f7041636d90a71c",
+                "url": "https://api.github.com/repos/tiny-blocks/building-blocks/zipball/d10fe4417b42ece6fac7ff4e0920d2d889afcf53",
+                "reference": "d10fe4417b42ece6fac7ff4e0920d2d889afcf53",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "ramsey/uuid": "^4.9",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/mapper": "^3.2",
-                "tiny-blocks/time": "^2.7",
-                "tiny-blocks/value-object": "^5.0"
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/mapper": "^3.7",
+                "tiny-blocks/time": "^2.12",
+                "tiny-blocks/uuid": "^1.1",
+                "tiny-blocks/value-object": "^5.1"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
-                "squizlabs/php_codesniffer": "^4.0",
-                "symfony/event-dispatcher-contracts": "^3.7"
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
+                "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
             "autoload": {
@@ -1965,15 +1760,18 @@
                 }
             ],
             "description": "Implements tactical DDD building blocks for PHP: entities, aggregate roots, domain events, snapshots, and upcasters.",
-            "homepage": "https://github.com/tiny-blocks/building-blocks",
+            "homepage": "https://tiny-blocks.github.io/building-blocks/",
             "keywords": [
                 "aggregate-root",
                 "building-blocks",
                 "ddd",
                 "domain-driven-design",
                 "domain-events",
+                "entity",
                 "event-sourcing",
                 "integration-events",
+                "open-source",
+                "php",
                 "snapshot",
                 "tiny-blocks",
                 "upcaster",
@@ -1983,35 +1781,36 @@
                 "issues": "https://github.com/tiny-blocks/building-blocks/issues",
                 "source": "https://github.com/tiny-blocks/building-blocks"
             },
-            "time": "2026-11-13T17:30:08+00:00"
+            "time": "2026-12-31T21:05:16+00:00",
+            "published-time": "2026-12-31T21:05:21+00:00"
         },
         {
             "name": "tiny-blocks/collection",
-            "version": "2.6.3",
+            "version": "2.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/collection.git",
-                "reference": "faf39362b95a66a9e27d506f305223a5182ee0de"
+                "reference": "273bb5e1e229540c5916f5652c07b9194fd67f0f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/collection/zipball/faf39362b95a66a9e27d506f305223a5182ee0de",
-                "reference": "faf39362b95a66a9e27d506f305223a5182ee0de",
+                "url": "https://api.github.com/repos/tiny-blocks/collection/zipball/273bb5e1e229540c5916f5652c07b9194fd67f0f",
+                "reference": "273bb5e1e229540c5916f5652c07b9194fd67f0f",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "tiny-blocks/mapper": "^3.2"
+                "tiny-blocks/mapper": "^3.6"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0",
-                "symfony/console": "^8.1",
-                "tiny-blocks/currency": "^2.3"
+                "tiny-blocks/currency": "^3.0",
+                "tiny-blocks/value-object": "^5.1"
             },
             "type": "library",
             "autoload": {
@@ -2030,47 +1829,51 @@
                 }
             ],
             "description": "Models a type-safe, fluent collection API for PHP with eager and lazy pipelines over arrays, iterators, and generators.",
-            "homepage": "https://github.com/tiny-blocks/collection",
+            "homepage": "https://tiny-blocks.github.io/collection/",
             "keywords": [
                 "collection",
                 "collections",
+                "fluent-interface",
                 "generators",
                 "iterators",
                 "lazy-evaluation",
                 "list",
+                "open-source",
+                "php",
                 "pipeline",
                 "tiny-blocks",
-                "yield"
+                "type-safe"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/collection/issues",
                 "source": "https://github.com/tiny-blocks/collection"
             },
-            "time": "2026-10-24T18:40:36+00:00"
+            "time": "2026-12-31T20:54:29+00:00",
+            "published-time": "2026-12-31T20:54:33+00:00"
         },
         {
             "name": "tiny-blocks/environment-variable",
-            "version": "3.0.0",
+            "version": "3.1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/environment-variable.git",
-                "reference": "93e7b4ffae03d21affa1ba278bf9a36fbb90d9e7"
+                "reference": "b7cce14284d7eecd866eb2188649bd1fac932952"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/environment-variable/zipball/93e7b4ffae03d21affa1ba278bf9a36fbb90d9e7",
-                "reference": "93e7b4ffae03d21affa1ba278bf9a36fbb90d9e7",
+                "url": "https://api.github.com/repos/tiny-blocks/environment-variable/zipball/b7cce14284d7eecd866eb2188649bd1fac932952",
+                "reference": "b7cce14284d7eecd866eb2188649bd1fac932952",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2090,30 +1893,36 @@
                 }
             ],
             "description": "Provides a type-safe environment variable reader for PHP, with strict integer and boolean conversion.",
-            "homepage": "https://github.com/tiny-blocks/environment-variable",
+            "homepage": "https://tiny-blocks.github.io/environment-variable/",
             "keywords": [
                 "configuration",
-                "environment-variable",
-                "tiny-blocks"
+                "env",
+                "environment",
+                "environment-variables",
+                "open-source",
+                "php",
+                "tiny-blocks",
+                "type-safe"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/environment-variable/issues",
                 "source": "https://github.com/tiny-blocks/environment-variable"
             },
-            "time": "2026-11-04T13:33:49+00:00"
+            "time": "2026-12-31T20:46:48+00:00",
+            "published-time": "2026-12-31T20:46:53+00:00"
         },
         {
             "name": "tiny-blocks/http",
-            "version": "8.0.0",
+            "version": "10.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http.git",
-                "reference": "e5d6272a1010650ea375bb33938afa4a03a159f0"
+                "reference": "b6d28551b26fa652263fcfba0405db02fa5c769c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http/zipball/e5d6272a1010650ea375bb33938afa4a03a159f0",
-                "reference": "e5d6272a1010650ea375bb33938afa4a03a159f0",
+                "url": "https://api.github.com/repos/tiny-blocks/http/zipball/b6d28551b26fa652263fcfba0405db02fa5c769c",
+                "reference": "b6d28551b26fa652263fcfba0405db02fa5c769c",
                 "shasum": ""
             },
             "require": {
@@ -2121,23 +1930,27 @@
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.1",
                 "psr/http-message": "^2.0",
-                "tiny-blocks/mapper": "^3.2",
-                "tiny-blocks/time": "^2.7"
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/mapper": "^3.7",
+                "tiny-blocks/time": "^2.13"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
-                "guzzlehttp/guzzle": "^8.3",
+                "ergebnis/composer-normalize": "^2.59",
+                "guzzlehttp/guzzle": "^8.8",
                 "infection/infection": "^0.35",
-                "laminas/laminas-httphandlerrunner": "^2.14",
-                "nyholm/psr7": "^1.8",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
+                "laminas/laminas-httphandlerrunner": "^2.15",
+                "nyholm/psr7": "^1.8.3",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
-                "slevomat/coding-standard": "^8.31",
-                "slim/psr7": "^1.8",
-                "slim/slim": "^4.15",
+                "slevomat/coding-standard": "^8.32",
+                "slim/psr7": "^1.9",
+                "slim/slim": "^4.16",
                 "squizlabs/php_codesniffer": "^4.0"
+            },
+            "suggest": {
+                "guzzlehttp/guzzle": "Required, at version 8.3 or later, for InterruptionDetectingClient to recognize an interrupted response."
             },
             "type": "library",
             "autoload": {
@@ -2155,16 +1968,17 @@
                     "homepage": "https://github.com/gustavofreze"
                 }
             ],
-            "description": "Implements PSR-7, PSR-15, PSR-17 and PSR-18 HTTP primitives for PHP, with a fluent response builder, cookies, cache control, and a PSR-18 client facade.",
-            "homepage": "https://github.com/tiny-blocks/http",
+            "description": "Typed HTTP for PHP on top of PSR-7 and PSR-18, with a fluent response builder, cookies, cache control, and a client with retries, redirects, and typed failures.",
+            "homepage": "https://tiny-blocks.github.io/http/",
             "keywords": [
+                "cache-control",
                 "cookie",
                 "http",
                 "http-client",
-                "http-codes",
                 "http-server",
-                "psr-15",
-                "psr-17",
+                "http-status-codes",
+                "open-source",
+                "php",
                 "psr-18",
                 "psr-7",
                 "tiny-blocks"
@@ -2173,20 +1987,21 @@
                 "issues": "https://github.com/tiny-blocks/http/issues",
                 "source": "https://github.com/tiny-blocks/http"
             },
-            "time": "2026-11-07T11:49:25+00:00"
+            "time": "2026-12-31T21:02:27+00:00",
+            "published-time": "2026-12-31T21:02:32+00:00"
         },
         {
             "name": "tiny-blocks/http-correlation-id",
-            "version": "2.1.4",
+            "version": "2.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http-correlation-id.git",
-                "reference": "5db9af686b147fea2ee8a139ee16dbe831201bef"
+                "reference": "f062e19993238e76da96c407c32dad334108aed5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http-correlation-id/zipball/5db9af686b147fea2ee8a139ee16dbe831201bef",
-                "reference": "5db9af686b147fea2ee8a139ee16dbe831201bef",
+                "url": "https://api.github.com/repos/tiny-blocks/http-correlation-id/zipball/f062e19993238e76da96c407c32dad334108aed5",
+                "reference": "f062e19993238e76da96c407c32dad334108aed5",
                 "shasum": ""
             },
             "require": {
@@ -2195,15 +2010,15 @@
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
                 "psr/log": "^3.0",
-                "ramsey/uuid": "^4.9"
+                "tiny-blocks/uuid": "^1.1"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
-                "guzzlehttp/psr7": "^3.2",
+                "ergebnis/composer-normalize": "^2.59",
+                "guzzlehttp/psr7": "^3.7",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2223,33 +2038,39 @@
                 }
             ],
             "description": "Ensures every HTTP request has a correlation identifier propagated through requests, responses, and logs.",
-            "homepage": "https://github.com/tiny-blocks/http-correlation-id",
+            "homepage": "https://tiny-blocks.github.io/http-correlation-id/",
             "keywords": [
                 "correlation-id",
                 "http",
                 "logging",
+                "middleware",
                 "observability",
+                "open-source",
+                "php",
                 "psr-15",
-                "tiny-blocks"
+                "request-id",
+                "tiny-blocks",
+                "tracing"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/http-correlation-id/issues",
                 "source": "https://github.com/tiny-blocks/http-correlation-id"
             },
-            "time": "2026-10-24T18:38:50+00:00"
+            "time": "2026-12-31T21:04:29+00:00",
+            "published-time": "2026-12-31T21:04:34+00:00"
         },
         {
             "name": "tiny-blocks/http-error-handler",
-            "version": "3.0.0",
+            "version": "4.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http-error-handler.git",
-                "reference": "c2a8d7572a311bb42e08742649d3ed69aed95206"
+                "reference": "6a5fe7663e8b19651283b18faacc4e19621fcdf4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http-error-handler/zipball/c2a8d7572a311bb42e08742649d3ed69aed95206",
-                "reference": "c2a8d7572a311bb42e08742649d3ed69aed95206",
+                "url": "https://api.github.com/repos/tiny-blocks/http-error-handler/zipball/6a5fe7663e8b19651283b18faacc4e19621fcdf4",
+                "reference": "6a5fe7663e8b19651283b18faacc4e19621fcdf4",
                 "shasum": ""
             },
             "require": {
@@ -2258,22 +2079,26 @@
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
                 "psr/log": "^3.0",
-                "tiny-blocks/http": "^8.0",
-                "tiny-blocks/http-correlation-id": "^2.1"
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/http": "^10.0",
+                "tiny-blocks/http-correlation-id": "^2.4"
+            },
+            "conflict": {
+                "sentry/sentry": "<5.0"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
-                "guzzlehttp/psr7": "^3.2",
+                "ergebnis/composer-normalize": "^2.59",
+                "guzzlehttp/psr7": "^3.7",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "sentry/sentry": "^4.34",
-                "slevomat/coding-standard": "^8.31",
-                "slim/slim": "^4.15",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "sentry/sentry": "^5.0",
+                "slevomat/coding-standard": "^8.32",
+                "slim/slim": "^4.16",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "suggest": {
-                "sentry/sentry": "Required to use SentryReporter (^4.0)."
+                "sentry/sentry": "Required to use SentryReporter, which needs version 5 (^5.0)."
             },
             "type": "library",
             "autoload": {
@@ -2292,57 +2117,66 @@
                 }
             ],
             "description": "PSR-15 error handler that maps thrown exceptions to structured JSON error responses with optional logging.",
-            "homepage": "https://github.com/tiny-blocks/http-error-handler",
+            "homepage": "https://tiny-blocks.github.io/http-error-handler/",
             "keywords": [
+                "error-handler",
                 "error-handling",
+                "exception-handler",
                 "exception-mapping",
                 "http",
+                "middleware",
                 "observability",
+                "open-source",
+                "php",
                 "psr-15",
+                "sentry",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/http-error-handler/issues",
                 "source": "https://github.com/tiny-blocks/http-error-handler"
             },
-            "time": "2026-11-07T11:52:57+00:00"
+            "time": "2026-12-31T21:11:26+00:00",
+            "published-time": "2026-12-31T21:11:30+00:00"
         },
         {
             "name": "tiny-blocks/http-health-check",
-            "version": "1.2.0",
+            "version": "1.8.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http-health-check.git",
-                "reference": "a40ecbbf2e3e8b7cb41c2629df7841e47ee1078f"
+                "reference": "94c257398b34fa548489bb7e18ed0f6207a88db7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http-health-check/zipball/a40ecbbf2e3e8b7cb41c2629df7841e47ee1078f",
-                "reference": "a40ecbbf2e3e8b7cb41c2629df7841e47ee1078f",
+                "url": "https://api.github.com/repos/tiny-blocks/http-health-check/zipball/94c257398b34fa548489bb7e18ed0f6207a88db7",
+                "reference": "94c257398b34fa548489bb7e18ed0f6207a88db7",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
                 "psr/http-message": "^2.0",
                 "psr/http-server-handler": "^1.0",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/http": "^8.0",
-                "tiny-blocks/time": "^2.7"
+                "psr/log": "^3.0",
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/http": "^10.0",
+                "tiny-blocks/mapper": "^3.6",
+                "tiny-blocks/time": "^2.12"
             },
             "require-dev": {
-                "aws/aws-sdk-php": "^3.402",
-                "doctrine/dbal": "^4.5",
-                "ergebnis/composer-normalize": "^2.54",
-                "guzzlehttp/psr7": "^3.2",
+                "aws/aws-sdk-php": "^3.415",
+                "doctrine/dbal": "^4.6",
+                "ergebnis/composer-normalize": "^2.59",
+                "guzzlehttp/psr7": "^3.7",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "suggest": {
                 "aws/aws-sdk-php": "Required to use SsmHealthCheck (AWS SSM health check).",
-                "doctrine/dbal": "Required to use DoctrineHealthCheck (database health check)."
+                "doctrine/dbal": "Required to use DoctrineHealthCheck (database health check). Tested with ^4.5."
             },
             "type": "library",
             "autoload": {
@@ -2361,12 +2195,16 @@
                 }
             ],
             "description": "PSR-15 liveness and readiness request handlers with configurable health checks for HTTP services.",
-            "homepage": "https://github.com/tiny-blocks/http-health-check",
+            "homepage": "https://tiny-blocks.github.io/http-health-check/",
             "keywords": [
                 "health-check",
                 "http",
+                "kubernetes",
                 "liveness",
+                "monitoring",
                 "observability",
+                "open-source",
+                "php",
                 "psr-15",
                 "readiness",
                 "tiny-blocks"
@@ -2375,20 +2213,21 @@
                 "issues": "https://github.com/tiny-blocks/http-health-check/issues",
                 "source": "https://github.com/tiny-blocks/http-health-check"
             },
-            "time": "2026-11-07T11:53:06+00:00"
+            "time": "2026-12-31T21:04:41+00:00",
+            "published-time": "2026-12-31T21:04:46+00:00"
         },
         {
             "name": "tiny-blocks/http-logging",
-            "version": "1.6.0",
+            "version": "1.11.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http-logging.git",
-                "reference": "c27177c08c2f7a83c6c32bf995ca0605751ad3ca"
+                "reference": "4c0a6f38cf39c634cb1f3d57910f064b3e3913d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http-logging/zipball/c27177c08c2f7a83c6c32bf995ca0605751ad3ca",
-                "reference": "c27177c08c2f7a83c6c32bf995ca0605751ad3ca",
+                "url": "https://api.github.com/repos/tiny-blocks/http-logging/zipball/4c0a6f38cf39c634cb1f3d57910f064b3e3913d5",
+                "reference": "4c0a6f38cf39c634cb1f3d57910f064b3e3913d5",
                 "shasum": ""
             },
             "require": {
@@ -2397,17 +2236,20 @@
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
                 "psr/log": "^3.0",
-                "tiny-blocks/http": "^8.0",
-                "tiny-blocks/http-correlation-id": "^2.1",
-                "tiny-blocks/time": "^2.7"
+                "tiny-blocks/http": "^10.0",
+                "tiny-blocks/http-correlation-id": "^2.4",
+                "tiny-blocks/time": "^2.12"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
-                "guzzlehttp/psr7": "^3.2",
+                "ergebnis/composer-normalize": "^2.59",
+                "guzzlehttp/psr7": "^3.7",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "nyholm/psr7": "^1.8.3",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
+                "slim/http": "^1.4",
+                "slim/psr7": "^1.9",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2426,47 +2268,56 @@
                     "homepage": "https://github.com/gustavofreze"
                 }
             ],
-            "description": "PSR-15 middleware that logs HTTP request and response metadata with request duration.",
-            "homepage": "https://github.com/tiny-blocks/http-logging",
+            "description": "PSR-15 middleware that logs each HTTP request and its response, with the status, the duration, the query, and the body up to a limit.",
+            "homepage": "https://tiny-blocks.github.io/http-logging/",
             "keywords": [
                 "http",
+                "http-logging",
                 "logging",
+                "middleware",
                 "observability",
+                "open-source",
+                "php",
                 "psr-15",
+                "request-logging",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/http-logging/issues",
                 "source": "https://github.com/tiny-blocks/http-logging"
             },
-            "time": "2026-11-10T01:39:26+00:00"
+            "time": "2026-12-31T21:12:07+00:00",
+            "published-time": "2026-12-31T21:12:12+00:00"
         },
         {
             "name": "tiny-blocks/http-query",
-            "version": "3.0.0",
+            "version": "4.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/http-query.git",
-                "reference": "6b87edd4aa12a26c68b4dc095a20509d103c926c"
+                "reference": "dcc746f331b55b353eaf9e5c8f005273e8d7a961"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/http-query/zipball/6b87edd4aa12a26c68b4dc095a20509d103c926c",
-                "reference": "6b87edd4aa12a26c68b4dc095a20509d103c926c",
+                "url": "https://api.github.com/repos/tiny-blocks/http-query/zipball/dcc746f331b55b353eaf9e5c8f005273e8d7a961",
+                "reference": "dcc746f331b55b353eaf9e5c8f005273e8d7a961",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/http": "^8.0"
+                "psr/http-message": "^2.0",
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/http": "^10.0",
+                "tiny-blocks/mapper": "^3.6",
+                "tiny-blocks/time": "^2.13"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "nyholm/psr7": "^1.8",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "nyholm/psr7": "^1.8.3",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2486,49 +2337,60 @@
                 }
             ],
             "description": "Typed, framework-independent toolkit for HTTP collection queries (RSQL filtering, sorting, and offset and cursor pagination) that never touches a data store.",
-            "homepage": "https://github.com/tiny-blocks/http-query",
+            "homepage": "https://tiny-blocks.github.io/http-query/",
             "keywords": [
                 "JSON-API",
                 "cursor-pagination",
+                "filtering",
+                "http",
                 "http-query",
+                "keyset-pagination",
                 "link-header",
+                "open-source",
                 "pagination",
+                "php",
                 "query-string",
                 "rsql",
+                "sorting",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/http-query/issues",
                 "source": "https://github.com/tiny-blocks/http-query"
             },
-            "time": "2026-11-07T11:54:44+00:00"
+            "time": "2026-12-31T21:06:38+00:00",
+            "published-time": "2026-12-31T21:06:43+00:00"
         },
         {
             "name": "tiny-blocks/logger",
-            "version": "4.0.3",
+            "version": "4.3.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/logger.git",
-                "reference": "6b1eba4373d38032499b81bee67c90050a8ed14e"
+                "reference": "62b45b65954e0d04991a617c59780223e2115e23"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/logger/zipball/6b1eba4373d38032499b81bee67c90050a8ed14e",
-                "reference": "6b1eba4373d38032499b81bee67c90050a8ed14e",
+                "url": "https://api.github.com/repos/tiny-blocks/logger/zipball/62b45b65954e0d04991a617c59780223e2115e23",
+                "reference": "62b45b65954e0d04991a617c59780223e2115e23",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
                 "psr/log": "^3.0",
-                "tiny-blocks/collection": "^2.6"
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/time": "^2.13"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
+            },
+            "suggest": {
+                "ext-mbstring": "Required to redact fields and to repair text that is not valid UTF-8."
             },
             "type": "library",
             "autoload": {
@@ -2547,46 +2409,52 @@
                 }
             ],
             "description": "Emits PSR-3 structured logs for PHP, with correlation tracking, a severity threshold, configurable redaction, and backend-neutral metrics.",
-            "homepage": "https://github.com/tiny-blocks/logger",
+            "homepage": "https://tiny-blocks.github.io/logger/",
             "keywords": [
                 "Metrics",
                 "cloudwatch",
+                "correlation-id",
                 "emf",
                 "logger",
                 "logging",
+                "observability",
+                "open-source",
+                "php",
                 "psr-3",
                 "redaction",
+                "structured-logging",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/logger/issues",
                 "source": "https://github.com/tiny-blocks/logger"
             },
-            "time": "2026-10-24T18:40:57+00:00"
+            "time": "2026-12-31T21:00:49+00:00",
+            "published-time": "2026-12-31T21:00:53+00:00"
         },
         {
             "name": "tiny-blocks/mapper",
-            "version": "3.2.4",
+            "version": "3.7.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/mapper.git",
-                "reference": "b691b4a89f5e8f2c0f53b964b0ad65b76e35ee62"
+                "reference": "0e9c8b0d33c02f2660776b631efec61bda188ce5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/mapper/zipball/b691b4a89f5e8f2c0f53b964b0ad65b76e35ee62",
-                "reference": "b691b4a89f5e8f2c0f53b964b0ad65b76e35ee62",
+                "url": "https://api.github.com/repos/tiny-blocks/mapper/zipball/0e9c8b0d33c02f2660776b631efec61bda188ce5",
+                "reference": "0e9c8b0d33c02f2660776b631efec61bda188ce5",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0",
                 "tiny-blocks/time": "^2.1"
             },
@@ -2607,60 +2475,60 @@
                 }
             ],
             "description": "Maps PHP objects to and from arrays, JSON, and iterables through reflection and pluggable strategies.",
-            "homepage": "https://github.com/tiny-blocks/mapper",
+            "homepage": "https://tiny-blocks.github.io/mapper/",
             "keywords": [
-                "collections",
                 "deserialization",
                 "dto",
-                "enums",
-                "flat-row-mapping",
                 "hydration",
+                "hydrator",
                 "json",
                 "mapper",
-                "nested-objects",
                 "object-mapper",
-                "polymorphic-subtypes",
+                "open-source",
+                "php",
                 "serialization",
                 "tiny-blocks",
-                "value-objects"
+                "value-object"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/mapper/issues",
                 "source": "https://github.com/tiny-blocks/mapper"
             },
-            "time": "2026-10-24T18:39:16+00:00"
+            "time": "2026-12-31T20:50:19+00:00",
+            "published-time": "2026-12-31T20:50:23+00:00"
         },
         {
             "name": "tiny-blocks/outbox",
-            "version": "7.0.0",
+            "version": "9.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/outbox.git",
-                "reference": "c702b315fcda52d48753e4a0a9127f31f7b73f48"
+                "reference": "1ed9a444d82a03cf5e5a74ef2748a4342b1c68ed"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/outbox/zipball/c702b315fcda52d48753e4a0a9127f31f7b73f48",
-                "reference": "c702b315fcda52d48753e4a0a9127f31f7b73f48",
+                "url": "https://api.github.com/repos/tiny-blocks/outbox/zipball/1ed9a444d82a03cf5e5a74ef2748a4342b1c68ed",
+                "reference": "1ed9a444d82a03cf5e5a74ef2748a4342b1c68ed",
                 "shasum": ""
             },
             "require": {
-                "doctrine/dbal": "^4.5",
+                "doctrine/dbal": "^4.6",
                 "php": "^8.5",
-                "ramsey/uuid": "^4.9",
-                "tiny-blocks/building-blocks": "^7.0",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/mapper": "^3.2"
+                "tiny-blocks/building-blocks": "^8.1",
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/mapper": "^3.6",
+                "tiny-blocks/time": "^2.13",
+                "tiny-blocks/uuid": "^1.1"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0",
-                "tiny-blocks/docker-container": "^5.0",
-                "tiny-blocks/environment-variable": "^2.0"
+                "tiny-blocks/docker-container": "^7.0",
+                "tiny-blocks/environment-variable": "^3.1"
             },
             "type": "library",
             "autoload": {
@@ -2679,18 +2547,21 @@
                 }
             ],
             "description": "Write-side adapter for the Transactional Outbox pattern that persists domain events atomically with aggregate state through Doctrine DBAL.",
-            "homepage": "https://github.com/tiny-blocks/outbox",
+            "homepage": "https://tiny-blocks.github.io/outbox/",
             "keywords": [
                 "ddd",
+                "doctrine-dbal",
                 "domain-events",
                 "event-driven",
-                "event-persistence",
-                "event-serialization",
                 "event-sourcing",
-                "event-store",
-                "event-versioning",
                 "integration-events",
+                "mariadb",
+                "mysql",
+                "open-source",
                 "outbox",
+                "outbox-pattern",
+                "php",
+                "postgresql",
                 "tiny-blocks",
                 "transactional-outbox"
             ],
@@ -2698,34 +2569,35 @@
                 "issues": "https://github.com/tiny-blocks/outbox/issues",
                 "source": "https://github.com/tiny-blocks/outbox"
             },
-            "time": "2026-11-13T17:35:40+00:00"
+            "time": "2026-12-31T21:12:08+00:00",
+            "published-time": "2026-12-31T21:12:12+00:00"
         },
         {
             "name": "tiny-blocks/time",
-            "version": "2.7.5",
+            "version": "2.13.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/time.git",
-                "reference": "283fc15e41400659486ef7981ed61af7086879b0"
+                "reference": "c0697851b3aec7b8fdc11e173ad1f205de254a0a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/time/zipball/283fc15e41400659486ef7981ed61af7086879b0",
-                "reference": "283fc15e41400659486ef7981ed61af7086879b0",
+                "url": "https://api.github.com/repos/tiny-blocks/time/zipball/c0697851b3aec7b8fdc11e173ad1f205de254a0a",
+                "reference": "c0697851b3aec7b8fdc11e173ad1f205de254a0a",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/mapper": "^3.2",
-                "tiny-blocks/value-object": "^5.0"
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/mapper": "^3.7",
+                "tiny-blocks/value-object": "^5.1"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2745,15 +2617,17 @@
                 }
             ],
             "description": "Models time as immutable value objects for PHP: instants, durations, periods, timezones, and time-of-day, all UTC-normalized.",
-            "homepage": "https://github.com/tiny-blocks/time",
+            "homepage": "https://tiny-blocks.github.io/time/",
             "keywords": [
+                "clock",
                 "date",
                 "datetime",
                 "duration",
                 "instant",
                 "iso-8601",
-                "monotonic-clock",
+                "open-source",
                 "period",
+                "php",
                 "time",
                 "timezone",
                 "tiny-blocks",
@@ -2764,31 +2638,99 @@
                 "issues": "https://github.com/tiny-blocks/time/issues",
                 "source": "https://github.com/tiny-blocks/time"
             },
-            "time": "2026-11-02T18:35:12+00:00"
+            "time": "2026-12-31T20:57:34+00:00",
+            "published-time": "2026-12-31T20:57:39+00:00"
         },
         {
-            "name": "tiny-blocks/value-object",
-            "version": "5.0.5",
+            "name": "tiny-blocks/uuid",
+            "version": "1.1.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/tiny-blocks/value-object.git",
-                "reference": "4bfbcc10a7c5b418892043d631eeee8168bae1a0"
+                "url": "https://github.com/tiny-blocks/uuid.git",
+                "reference": "1b4f5e8867748d46703ca73e1bfa087f572514d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/value-object/zipball/4bfbcc10a7c5b418892043d631eeee8168bae1a0",
-                "reference": "4bfbcc10a7c5b418892043d631eeee8168bae1a0",
+                "url": "https://api.github.com/repos/tiny-blocks/uuid/zipball/1b4f5e8867748d46703ca73e1bfa087f572514d5",
+                "reference": "1b4f5e8867748d46703ca73e1bfa087f572514d5",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.5",
+                "php-64bit": "^8.5",
+                "tiny-blocks/mapper": "^3.6",
+                "tiny-blocks/time": "^2.13",
+                "tiny-blocks/value-object": "^5.1"
+            },
+            "require-dev": {
+                "ergebnis/composer-normalize": "^2.59",
+                "infection/infection": "^0.35",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "TinyBlocks\\Uuid\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gustavo Freze de Araujo Santos",
+                    "homepage": "https://github.com/gustavofreze"
+                }
+            ],
+            "description": "Immutable value objects for UUIDs, one type for each version, following RFC 9562.",
+            "homepage": "https://tiny-blocks.github.io/uuid/",
+            "keywords": [
+                "UUIDv4",
+                "UUIDv5",
+                "guid",
+                "identifier",
+                "open-source",
+                "php",
+                "rfc-9562",
+                "tiny-blocks",
+                "uuid",
+                "uuidv7",
+                "value-object"
+            ],
+            "support": {
+                "issues": "https://github.com/tiny-blocks/uuid/issues",
+                "source": "https://github.com/tiny-blocks/uuid"
+            },
+            "time": "2026-12-31T20:59:32+00:00",
+            "published-time": "2026-12-31T20:59:37+00:00"
+        },
+        {
+            "name": "tiny-blocks/value-object",
+            "version": "5.1.6",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tiny-blocks/value-object.git",
+                "reference": "9847dea7f1a27e915bbb260446361b3e1dab161e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tiny-blocks/value-object/zipball/9847dea7f1a27e915bbb260446361b3e1dab161e",
+                "reference": "9847dea7f1a27e915bbb260446361b3e1dab161e",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -2808,21 +2750,25 @@
                 }
             ],
             "description": "Defines the default behavior contract for PHP value objects with structural equality.",
-            "homepage": "https://github.com/tiny-blocks/value-object",
+            "homepage": "https://tiny-blocks.github.io/value-object/",
             "keywords": [
                 "ddd",
+                "domain-driven-design",
                 "hash-code",
+                "immutability",
                 "immutable",
+                "open-source",
+                "php",
                 "structural-equality",
                 "tiny-blocks",
-                "value-object",
-                "vo"
+                "value-object"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/value-object/issues",
                 "source": "https://github.com/tiny-blocks/value-object"
             },
-            "time": "2026-10-24T18:40:29+00:00"
+            "time": "2026-12-31T20:46:42+00:00",
+            "published-time": "2026-12-31T20:46:47+00:00"
         }
     ],
     "packages-dev": [
@@ -7386,20 +7332,27 @@
         },
         {
             "name": "symfony/process",
-            "version": "v8.1.10",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/08aa69fa0998bb65a089f9e148a2c0f8b391398e",
-                "reference": "08aa69fa0998bb65a089f9e148a2c0f8b391398e",
+                "url": "https://api.github.com/repos/symfony/process/zipball/3c4db0b39b5a401d2093e164e33983e550791201",
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1"
+            },
+            "conflict": {
+                "symfony/dependency-injection": "<8.1"
+            },
+            "require-dev": {
+                "symfony/config": "^7.4|^8.0",
+                "symfony/dependency-injection": "^8.1"
             },
             "type": "library",
             "autoload": {
@@ -7427,7 +7380,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v8.1.10"
+                "source": "https://github.com/symfony/process/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -7447,7 +7400,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:40:25+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:10:45+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -7771,31 +7725,31 @@
         },
         {
             "name": "tiny-blocks/docker-container",
-            "version": "6.1.0",
+            "version": "7.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/docker-container.git",
-                "reference": "ceccfe45066cc8b0f6e7f23cb64bd44f62a75fb9"
+                "reference": "ef229d345a963bb3714f40f23667e8e1efba4cea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/docker-container/zipball/ceccfe45066cc8b0f6e7f23cb64bd44f62a75fb9",
-                "reference": "ceccfe45066cc8b0f6e7f23cb64bd44f62a75fb9",
+                "url": "https://api.github.com/repos/tiny-blocks/docker-container/zipball/ef229d345a963bb3714f40f23667e8e1efba4cea",
+                "reference": "ef229d345a963bb3714f40f23667e8e1efba4cea",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "symfony/process": "^8.1",
-                "tiny-blocks/collection": "^2.6",
-                "tiny-blocks/ksuid": "^2.0",
-                "tiny-blocks/time": "^2.7"
+                "symfony/process": "^8.2.3",
+                "tiny-blocks/collection": "^2.10",
+                "tiny-blocks/ksuid": "^4.0",
+                "tiny-blocks/time": "^2.13"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -7815,45 +7769,50 @@
                 }
             ],
             "description": "Manages Docker containers programmatically for PHP, aimed at integration tests and disposable infrastructure.",
-            "homepage": "https://github.com/tiny-blocks/docker-container",
+            "homepage": "https://tiny-blocks.github.io/docker-container/",
             "keywords": [
                 "container",
-                "disposable-infrastructure",
                 "docker",
-                "integration-tests",
+                "docker-container",
+                "integration-testing",
+                "open-source",
+                "php",
+                "phpunit",
+                "testcontainers",
+                "testing",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/docker-container/issues",
                 "source": "https://github.com/tiny-blocks/docker-container"
             },
-            "time": "2026-11-14T17:39:42+00:00",
-            "published-time": "2026-11-14T17:40:02+00:00"
+            "time": "2026-12-31T22:21:10+00:00",
+            "published-time": "2026-12-31T22:21:15+00:00"
         },
         {
             "name": "tiny-blocks/encoder",
-            "version": "4.0.5",
+            "version": "4.0.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/encoder.git",
-                "reference": "6b387b3e264000cf4827d266efeecc9a8ae41947"
+                "reference": "dca4d84757745adb1432e4232d7074e9b3f234d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/encoder/zipball/6b387b3e264000cf4827d266efeecc9a8ae41947",
-                "reference": "6b387b3e264000cf4827d266efeecc9a8ae41947",
+                "url": "https://api.github.com/repos/tiny-blocks/encoder/zipball/dca4d84757745adb1432e4232d7074e9b3f234d3",
+                "reference": "dca4d84757745adb1432e4232d7074e9b3f234d3",
                 "shasum": ""
             },
             "require": {
-                "ext-bcmath": "*",
-                "php": "^8.5"
+                "php": "^8.5",
+                "php-64bit": "^8.5"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -7873,43 +7832,50 @@
                 }
             ],
             "description": "Encodes and decodes arbitrary strings to and from Base62 for PHP.",
-            "homepage": "https://github.com/tiny-blocks/encoder",
+            "homepage": "https://tiny-blocks.github.io/encoder/",
             "keywords": [
                 "base62",
+                "base62-encoding",
                 "decoder",
                 "encoder",
+                "encoding",
+                "open-source",
+                "php",
                 "tiny-blocks"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/encoder/issues",
                 "source": "https://github.com/tiny-blocks/encoder"
             },
-            "time": "2026-10-24T18:40:43+00:00"
+            "time": "2026-12-31T20:46:29+00:00",
+            "published-time": "2026-12-31T20:46:33+00:00"
         },
         {
             "name": "tiny-blocks/ksuid",
-            "version": "2.0.5",
+            "version": "4.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tiny-blocks/ksuid.git",
-                "reference": "b49ab6b79292005cc05d2b37c881c939afc14166"
+                "reference": "27b05f2bf38293e8ec30f9a2df6a23a6d25b324a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tiny-blocks/ksuid/zipball/b49ab6b79292005cc05d2b37c881c939afc14166",
-                "reference": "b49ab6b79292005cc05d2b37c881c939afc14166",
+                "url": "https://api.github.com/repos/tiny-blocks/ksuid/zipball/27b05f2bf38293e8ec30f9a2df6a23a6d25b324a",
+                "reference": "27b05f2bf38293e8ec30f9a2df6a23a6d25b324a",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.5",
-                "tiny-blocks/encoder": "^4.0"
+                "tiny-blocks/encoder": "^4.0.11",
+                "tiny-blocks/mapper": "^3.7",
+                "tiny-blocks/time": "^2.13"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.54",
+                "ergebnis/composer-normalize": "^2.59",
                 "infection/infection": "^0.35",
-                "phpstan/phpstan": "^2.3",
-                "phpunit/phpunit": "^13.4",
-                "slevomat/coding-standard": "^8.31",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^13.5",
+                "slevomat/coding-standard": "^8.32",
                 "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "library",
@@ -7929,18 +7895,24 @@
                 }
             ],
             "description": "Generates and inspects K-Sortable Unique Identifiers for PHP, globally unique and ordered by creation time.",
-            "homepage": "https://github.com/tiny-blocks/ksuid",
+            "homepage": "https://tiny-blocks.github.io/ksuid/",
             "keywords": [
+                "identifier",
                 "k-sortable",
                 "ksuid",
+                "open-source",
+                "php",
+                "sortable-id",
                 "tiny-blocks",
+                "unique-id",
                 "unique-identifier"
             ],
             "support": {
                 "issues": "https://github.com/tiny-blocks/ksuid/issues",
                 "source": "https://github.com/tiny-blocks/ksuid"
             },
-            "time": "2026-10-24T18:41:10+00:00"
+            "time": "2026-12-31T20:59:47+00:00",
+            "published-time": "2026-12-31T20:59:53+00:00"
         },
         {
             "name": "webmozart/assert",

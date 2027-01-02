@@ -27,7 +27,7 @@ final readonly class <Provider><Resource>Gateway implements <Resource>Gateway
             $headers = Headers::fromArray(entries: ['<auth-header>' => $this->settings->apiKey]);
             $request = Request::get(url: "/<resource>/{$<aggregate>->id->toString()}", headers: $headers);
             $response = $this->http->send(request: $request);
-        } catch (HttpException) {
+        } catch (HttpFailure) {
             throw <Gateway>Error::from(code: null)->toException();
         }
 

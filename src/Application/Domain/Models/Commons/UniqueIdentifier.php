@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PointsOfInterest\Application\Domain\Models\Commons;
 
-use Ramsey\Uuid\Uuid;
+use TinyBlocks\Uuid\UuidV7;
 
 final readonly class UniqueIdentifier
 {
@@ -14,7 +14,7 @@ final readonly class UniqueIdentifier
 
     public static function generate(): UniqueIdentifier
     {
-        return new UniqueIdentifier(value: Uuid::uuid7()->toString());
+        return new UniqueIdentifier(value: UuidV7::generate()->toString());
     }
 
     public function toString(): string

@@ -39,7 +39,7 @@ the SDK's own test seam, not `InMemoryTransport`.
 1. Transitions: closed to open after consecutive failures, half-open after a cooldown, closed again after consecutive
    successes.
 2. Thresholds, cooldown, and probe count come from the Settings VO.
-3. When open, the decorator raises an `HttpException` that the adapter translates into the matching application
+3. When open, the decorator raises an `HttpFailure` that the adapter translates into the matching application
    exception (for example `PaymentChargingGatewayUnavailable`).
 4. Like retry, circuit-breaker logic lives in a `Transport` decorator, not in the adapter body.
 

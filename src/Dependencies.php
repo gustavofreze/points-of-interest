@@ -11,8 +11,6 @@ use Pdo\Mysql;
 use PointsOfInterest\Application\Handlers\PointOfInterestRegistrationHandler;
 use PointsOfInterest\Application\Ports\Inbound\PointOfInterestRegistration;
 use PointsOfInterest\Application\Ports\Outbound\PointsOfInterest;
-use PointsOfInterest\Driven\PointOfInterest\Outbox\Event\PointOfInterestRegistered;
-use PointsOfInterest\Driven\PointOfInterest\Outbox\PointOfInterestEventPayloadSerializer;
 use PointsOfInterest\Driven\PointOfInterest\Outbox\PointOfInterestEventTranslator;
 use PointsOfInterest\Driven\PointOfInterest\Repository\PointOfInterestRepository;
 use PointsOfInterest\Driven\Shared\Database\MySql\MySqlEngine;
@@ -28,6 +26,7 @@ use TinyBlocks\Http\ErrorHandler\ErrorMiddleware;
 use TinyBlocks\Http\Logging\LogMiddleware;
 use TinyBlocks\HttpHealthCheck\DoctrineHealthCheck;
 use TinyBlocks\HttpHealthCheck\DrainMarker;
+use TinyBlocks\HttpHealthCheck\FailureLogger;
 use TinyBlocks\HttpHealthCheck\HealthChecks;
 use TinyBlocks\HttpHealthCheck\LivenessHandler;
 use TinyBlocks\HttpHealthCheck\ReadinessHandler;
@@ -36,9 +35,9 @@ use TinyBlocks\Logger\Redactions\SecretRedaction;
 use TinyBlocks\Logger\StreamLogger;
 use TinyBlocks\Mapper\Mapper;
 use TinyBlocks\Mapper\SnakeCase;
-use TinyBlocks\Mapper\Structured;
 use TinyBlocks\Outbox\DoctrineOutboxRepository;
 use TinyBlocks\Outbox\OutboxRepository;
+use TinyBlocks\Outbox\Serialization\PayloadSerializerReflection;
 use TinyBlocks\Outbox\Serialization\PayloadSerializers;
 
 use function DI\autowire;
@@ -86,14 +85,12 @@ final readonly class Dependencies
             },
             PointsOfInterest::class     => autowire(PointOfInterestRepository::class),
             OutboxRepository::class     => static function (ContainerInterface $container): OutboxRepository {
-                $mapper = Mapper::create()
-                    ->withNaming(namingStrategy: SnakeCase::create())
-                    ->withMapping(type: PointOfInterestRegistered::class, mapping: Structured::create());
+                $mapper = Mapper::create()->withNaming(namingStrategy: SnakeCase::create());
 
                 return new DoctrineOutboxRepository(
                     connection: $container->get(Connection::class),
                     serializers: PayloadSerializers::createFrom(
-                        elements: [new PointOfInterestEventPayloadSerializer(mapper: $mapper)]
+                        elements: [new PayloadSerializerReflection()->withMapper(mapper: $mapper)]
                     ),
                     translators: IntegrationEventTranslators::createFrom(
                         elements: [new PointOfInterestEventTranslator()]
@@ -133,8 +130,10 @@ final readonly class Dependencies
             ReadinessHandler::class => static function (ContainerInterface $container): ReadinessHandler {
                 $checks = HealthChecks::createFromEmpty()
                     ->withCritical(check: DoctrineHealthCheck::from(connection: $container->get(Connection::class)));
+                $failureLogger = FailureLogger::from(logger: $container->get(Logger::class));
 
-                return ReadinessHandler::from(checks: $checks, drainMarker: DrainMarker::default());
+                return ReadinessHandler::from(checks: $checks, drainMarker: DrainMarker::default())
+                    ->withFailureListener(listener: $failureLogger);
             }
         ];
     }
