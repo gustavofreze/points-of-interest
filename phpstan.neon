@@ -1,3 +1,8 @@
+# Since 3.2 the assert() of respect/validation narrows the type it receives, so PHPStan reports every call on typed input
+# as always true. The runtime rules still decide, and the package ships this file to silence only that report.
+includes:
+    - vendor/respect/validation/phpstan-ignores.neon
+
 # Level 5 adds argument-type checks on top of level 4's dead-code checks. Level 6 is the ceiling
 # that would demand iterable value-type docblocks (array<K, V>) on concrete classes, which the
 # php-code-style PHPDoc rule prohibits (PHPDoc lives on interfaces only), so raising past 5
